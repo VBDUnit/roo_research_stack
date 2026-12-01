@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "type": "url", "url": "https://this-domain-does-not-exist-2026.invalid/x" },
+    { "type": "url", "url": "https://httpstat.us/404" },
+    { "type": "url", "url": "https://ru.wikipedia.org/wiki/Python" }
+  ],
+  "context": "sub-topic: error handling test, looking for: anything"
+}

@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "type": "url", "url": "https://ru.wikipedia.org/wiki/GeForce_RTX_50" },
+    { "type": "url", "url": "https://ru.wikipedia.org/wiki/AMD_Ryzen" },
+    { "type": "url", "url": "https://ru.wikipedia.org/wiki/Большая_языковая_модель" }
+  ],
+  "context": "sub-topic: GPU and LLM landscape 2026, looking for: hardware and model basics"
+}

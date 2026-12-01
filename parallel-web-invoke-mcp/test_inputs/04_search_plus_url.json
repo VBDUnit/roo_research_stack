@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "type": "search", "query": "Qwen 3.6 27B benchmark" },
+    { "type": "url", "url": "https://en.wikipedia.org/wiki/Qwen" }
+  ],
+  "context": "sub-topic: Qwen model family, looking for: parameters, benchmarks, license"
+}
